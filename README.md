@@ -1,135 +1,46 @@
-<div align="center">
+![Hi, I’m Ni. AI Agent Developer · Backend Engineer · 青山黛](assets/hillindigo.svg)
 
-# Hi, I'm Ni 👋
+<p align="center">
+  <a href="https://hillindigo.ccwu.cc/"><strong>青山黛 · 博客</strong></a>　 /　 <a href="https://x.com/Hillindigo_A">X</a>　 /　 <a href="mailto:1397628709@qq.com">Email</a>
+</p>
 
-### Agent Developer · Go Backend Engineering Background
+你好，我是 Ni。做过 Go 后端实习，现在主要开发 AI Agent，业余喜欢做三维可视化。
 
-专注于将大模型能力落地为可运行、可验证的业务系统，而不只是聊天 Demo。
+## 代表项目
 
-I build business-oriented Agent applications by connecting LLM reasoning with deterministic backend workflows.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://orbital-live.1hillindigo.workers.dev/"><img src="assets/orbital.png" width="100%" alt="ORBITAL/LIVE · 全球卫星实时轨迹"/></a>
+<h3><a href="https://github.com/Hillindigo/orbital-live">ORBITAL/LIVE</a></h3>
+<p>在三维地球上追踪卫星，查看轨道和实时位置。独立线程计算轨道，数据源不可用时回退到本地快照。</p>
+<p><code>Three.js</code> <code>TypeScript</code> <code>SGP4</code></p>
+<p><a href="https://orbital-live.1hillindigo.workers.dev/"><strong>在线体验 ↗</strong></a>　<a href="https://github.com/Hillindigo/orbital-live">源码</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Hillindigo/ai-front-desk"><img src="assets/front-desk.svg" width="100%" alt="AI Front Desk · 咨询与预约流程示意"/></a>
+<h3><a href="https://github.com/Hillindigo/ai-front-desk">AI Front Desk</a></h3>
+<p>面向线下门店的智能前台原型。用模拟数据就能在本地体验从咨询、查档期到确认预约的全过程。</p>
+<p><code>Python</code> <code>FastAPI</code> <code>FAISS</code></p>
+<p><a href="https://github.com/Hillindigo/ai-front-desk"><strong>查看项目 ↗</strong></a></p>
+</td>
+</tr>
+</table>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Hillindigo-181717?style=flat-square&logo=github)](https://github.com/Hillindigo) [![Blog](https://img.shields.io/badge/Blog-青山黛-2f6f5e?style=flat-square&logo=astro)](https://hillindigo.ccwu.cc/) [![X](https://img.shields.io/badge/X-Hillindigo__A-000000?style=flat-square&logo=x)](https://x.com/Hillindigo_A) [![Email](https://img.shields.io/badge/Email-1397628709%40qq.com-1f6feb?style=flat-square&logo=maildotru&logoColor=white)](mailto:1397628709@qq.com)
+## 开源参与
 
-</div>
+- **[ZTools](https://github.com/ZToolsCenter/ZTools/pull/627)** · 支持在更新时最小化窗口，代码已合并。
+- **[pixi](https://github.com/prefix-dev/pixi/pull/6665)** · 提交修复，处理顶层 `concurrency` 配置被覆盖的问题。
+- **Hermes Agent** · 反馈并跟踪桌面端交互问题：[#80228](https://github.com/NousResearch/hermes-agent/issues/80228) 和 [#84345](https://github.com/NousResearch/hermes-agent/issues/84345)。
 
----
+## 常用工具
 
-## Current Focus
-
-- 构建面向真实业务流程的 **Agent 应用**，关注任务编排、RAG、Tool Calling 与结构化输出
-- 用确定性后端代码管理 **状态、权限、事务、冲突与幂等**，而不是把业务正确性交给 Prompt
-- 探索 Agent 的 **评测、可观测性、人工接管与失败降级**
-- 将 **Go 后端实习经验**形成的工程思维带入 AI 应用开发
-
----
-
-## Featured Projects
-
-### 01 · [衣姿 YiziKu](https://yiziku.pages.dev)
-
-> 面向 AI 图像创作的姿势、服装与人像参考库
-
-将人物姿势、服装搭配与人像素材整合到一个创作入口，并通过 AI 虚拟试穿工作流，把参考素材转化为人物换装与造型方案。
-
-**核心功能**
-
-- 姿势参考库：浏览人物动作与多角度参考
-- 服装参考库：探索不同风格的服装与穿搭
-- 人像参考库：为人物形象与造型提供创作素材
-- AI 虚拟试穿：串联人物照片、服装与姿势选择，生成换装效果
-- 中英文提示词参考与复制，辅助 AI 图像创作
-
-[在线体验 →](https://yiziku.pages.dev/)
+**后端与 Agent**　`Go`　`Python`　`FastAPI`　`SQL`　`FAISS`<br>
+**界面与部署**　`TypeScript`　`React`　`Three.js`　`Docker`　`Cloudflare`
 
 ---
-
-### 02 · [ORBITAL/LIVE](https://github.com/Hillindigo/orbital-live)
-
-> 实时三维卫星轨道追踪应用
-
-从实时 TLE 数据获取、SGP4 轨道传播到 WebGL 三维地球渲染，构建可交互、可部署的卫星可视化产品。
-
-**核心功能**
-
-- Three.js / WebGL 三维地球与卫星轨道渲染
-- satellite.js SGP4 轨道传播
-- Web Worker 计算与离线 TLE 快照降级
-- 自动化数据更新与 Cloudflare 部署
-- 卫星筛选、遥测查看和交互式探索
-
-`TypeScript` · `React` · `Three.js` · `Web Worker` · `Cloudflare`
-
-[在线体验 →](https://orbital-live.1hillindigo.workers.dev/) · [Repository →](https://github.com/Hillindigo/orbital-live)
-
----
-
-### 03 · [AI Front Desk](https://github.com/Hillindigo/ai-front-desk)
-
-> 面向线下服务门店的智能咨询、预约与运营 Agent
-
-把客户咨询、知识检索、预约排班、偏好记录、商家管理和人工接管串成可扩展的业务工作流。
-
-**核心功能**
-
-- 多 Agent 任务分类、路由与共享上下文
-- FAISS + Embedding 的 RAG 知识检索
-- 持久化会话、预约状态与冲突处理
-- SSE 流式事件、请求幂等与失败语义
-- 商家后台、权限边界、审计事件与人工接管
-
-`Python` · `FastAPI` · `FAISS` · `SQLite` · `SSE` · `GitHub Actions`
-
-**Boundary:** Local-first MVP with a reproducible Fake-provider baseline; not presented as production deployment evidence.
-
-[Repository →](https://github.com/Hillindigo/ai-front-desk)
-
----
-
-## Go Backend Experience
-
-具备 **Go 后端实习经历**。这段经历让我在开发 Agent 应用时，不只关注模型输出，也关注 API 契约、业务状态、数据持久化和服务可靠性。
-
----
-
-## Open-source Contributions
-
-- **[ZTools](https://github.com/ZToolsCenter/ZTools)** — 新增最小化更新窗口支持
-  - [Merged PR #627](https://github.com/ZToolsCenter/ZTools/pull/627) · 206 additions · 3 files changed
-
-- **[pixi](https://github.com/prefix-dev/pixi)** — 修复顶层 `concurrency` 配置覆盖问题
-  - [PR #6665](https://github.com/prefix-dev/pixi/pull/6665) · Open / awaiting review
-
-- **[Hermes Agent](https://github.com/NousResearch/hermes-agent)** — 提交并跟踪桌面端交互问题
-  - [Issue #80228](https://github.com/NousResearch/hermes-agent/issues/80228) · [Issue #84345](https://github.com/NousResearch/hermes-agent/issues/84345)
-
----
-
-## Technical Stack
-
-| Area | Technologies & Practices |
-|---|---|
-| **Agent Engineering** | Agent orchestration, RAG, Tool Calling, structured output, stateful workflows, evaluation |
-| **Backend** | Python, FastAPI, Go, REST API, SQL, WebSocket, SSE |
-| **Frontend & Visualization** | TypeScript, React, Three.js, Astro |
-| **Engineering** | GitHub Actions, Docker, automated testing, Cloudflare |
-
----
-
-## Connect
-
-- GitHub: [github.com/Hillindigo](https://github.com/Hillindigo)
-- Blog: [青山黛 · Hillindigo](https://hillindigo.ccwu.cc/)
-- X: [@Hillindigo_A](https://x.com/Hillindigo_A)
-- Email: [1397628709@qq.com](mailto:1397628709@qq.com)
-
----
-
-<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hillindigo/Hillindigo/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hillindigo/Hillindigo/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/Hillindigo/Hillindigo/output/github-contribution-grid-snake.svg" alt="Hillindigo GitHub contribution grid snake animation" />
+  <img width="100%" src="https://raw.githubusercontent.com/Hillindigo/Hillindigo/output/github-contribution-grid-snake.svg" alt="GitHub 贡献记录动画" />
 </picture>
-
-</div>

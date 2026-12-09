@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="866" height="455" viewBox="0 0 866 455">
+<title>AI Front Desk：从咨询、核对档期到确认预约的流程示意</title>
+<defs>
+<radialGradient id="bg" cx=".72" cy=".45" r=".75"><stop stop-color="#18494d"/><stop offset="1" stop-color="#05161f"/></radialGradient>
+<pattern id="g" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#99ede1" opacity=".18"/></pattern>
+<linearGradient id="sheet" x2=".6" y2="1"><stop stop-color="#326967"/><stop offset="1" stop-color="#112d35"/></linearGradient>
+</defs>
+<rect width="866" height="455" fill="url(#bg)"/><rect width="866" height="455" fill="url(#g)"/>
+<g stroke="#62c6bb" stroke-width="1.5" fill="none" opacity=".45">
+<circle cx="642" cy="229" r="190" stroke-dasharray="2 8"/><circle cx="642" cy="229" r="154"/><path d="M396 225h47q12 0 12-12v-78q0-14 14-14h116m-130 94v108q0 14 14 14h125" stroke-dasharray="6 6"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#eef7ef">
+<text x="39" y="218" font-weight="500" font-size="53" letter-spacing="-1.8">AI <tspan fill="#88ebda">Front Desk</tspan></text>
+<text x="42" y="269" font-size="24" letter-spacing="5">门店咨询与预约</text>
+<g transform="translate(507 74)"><rect width="214" height="85" rx="22" fill="#b9f0dd"/>
+<path d="M30 80v21l26-21" fill="#b9f0dd"/><g fill="#135351"><circle cx="44" cy="43" r="7"/><circle cx="69" cy="43" r="7"/><circle cx="94" cy="43" r="7"/></g><path stroke="#4c9d89" stroke-width="5" stroke-linecap="round" d="M128 35h57m-57 16h37"/></g>
+<g transform="translate(568 182)"><rect width="208" height="172" rx="22" stroke="#84cfc3" stroke-width="2" fill="url(#sheet)"/>
+<path d="M1 48H207M46-9v22m115-22v22" fill="none" stroke="#abe6d9" stroke-width="6" stroke-linecap="round"/>
+<path d="M34 80h2m40 0h2m40 0h2m40 0h2M34 111h2m40 0h2m40 0h2m40 0h2M34 142h2m40 0h2" stroke="#bce8df" stroke-linecap="round" stroke-width="13"/>
+<circle cx="179" cy="148" r="49" fill="#8be6c7" stroke="#123e42" stroke-width="6"/><path d="M157 148l14 14 28-31" stroke="#123e42" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g></svg>
