@@ -63,27 +63,7 @@ I build business-oriented Agent applications by connecting LLM reasoning with de
 
 ---
 
-### 03 · [ShopFlow](https://github.com/Hillindigo/ShopFlow)
-
-> 跨境电商智能导购 Agent MVP
-
-将商品检索、预算与目的地约束、价格估算、订单确认和多轮对话串联为一条可追踪的购物闭环。
-
-**核心功能**
-
-- Supervisor–Workers 多智能体协作与任务调度
-- 基于 Qdrant 的语义检索与结构化排序
-- Tool Calling 驱动商品搜索、估价、下单与取消订单
-- `DRAFT → CONFIRMED → CANCELLED` 状态化订单流程
-- React + TypeScript 前端与 WebSocket 流式交互
-
-`Python` · `FastAPI` · `AgentScope` · `Qdrant` · `React` · `WebSocket`
-
-[Repository →](https://github.com/Hillindigo/ShopFlow)
-
----
-
-### 04 · [AI Front Desk](https://github.com/Hillindigo/ai-front-desk)
+### 03 · [AI Front Desk](https://github.com/Hillindigo/ai-front-desk)
 
 > 面向线下服务门店的智能咨询、预约与运营 Agent
 
