@@ -8,6 +8,8 @@
 
 ## 代表项目
 
+<a href="https://yiziku.pages.dev/"><img src="assets/posewear.svg" width="100%" alt="衣姿 PoseWear · 姿势参考、服装搭配与 AI 虚拟试穿"/></a>
+
 ### [衣姿 PoseWear](https://yiziku.pages.dev/)
 
 按姿势、服装和人像挑选创作参考，复制中英文提示词，或上传照片体验 AI 虚拟试穿。
