@@ -8,6 +8,12 @@
 
 ## 代表项目
 
+### [衣姿 PoseWear](https://yiziku.pages.dev/)
+
+按姿势、服装和人像挑选创作参考，复制中英文提示词，或上传照片体验 AI 虚拟试穿。
+
+[**在线体验 ↗**](https://yiziku.pages.dev/)
+
 <table>
 <tr>
 <td width="50%" valign="top">
