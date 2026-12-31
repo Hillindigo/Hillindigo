@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 420" width="1400" height="420">
-<title>Hillindigo · 青山黛 — Hi, I’m Ni. AI Agent Developer · Backend Engineer</title>
+<title>Hillindigo · 青山黛 — Hi, I’m Ni. AI Agent Developer · Full-Stack Engineer</title>
 <defs>
 <linearGradient id="sky" x2=".85" y2=".4"><stop stop-color="#f4f1df"/><stop offset=".56" stop-color="#e8efe3"/><stop offset="1" stop-color="#abcac2"/></linearGradient>
 <linearGradient id="glow" x2="0" y2="1"><stop stop-color="#ffdb9b"/><stop offset="1" stop-color="#ea895c"/></linearGradient>
@@ -15,5 +15,5 @@
 <text x="126" y="89" font-size="22" font-weight="600" letter-spacing="4">HILLINDIGO</text>
 <text x="333" y="89" font-size="22" font-family="KaiTi,STKaiti,serif" letter-spacing="5">青山黛</text>
 <text x="72" y="214" font-family="Georgia,Times New Roman,serif" font-size="112" letter-spacing="-5">Hi, I’m Ni<tspan fill="#b85236">.</tspan></text>
-<text x="80" y="267" font-size="29" font-weight="500">AI Agent Developer · Backend Engineer</text>
+<text x="80" y="267" font-size="29" font-weight="500">AI Agent Developer · Full-Stack Engineer</text>
 </g></svg>

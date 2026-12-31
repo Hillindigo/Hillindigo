@@ -1,10 +1,10 @@
-![Hi, I’m Ni. AI Agent Developer · Backend Engineer · 青山黛](assets/hillindigo.svg)
+![Hi, I’m Ni. AI Agent Developer · Full-Stack Engineer · 青山黛](assets/hillindigo.svg)
 
 <p align="center">
   <a href="https://hillindigo.ccwu.cc/"><strong>青山黛 · 博客</strong></a>　 /　 <a href="https://x.com/Hillindigo_A">X</a>　 /　 <a href="mailto:1397628709@qq.com">Email</a>
 </p>
 
-你好，我是 Ni。做过 Go 后端实习，现在主要开发 AI Agent，业余喜欢做三维可视化。
+你好，我是 Ni。有过一段 Go 后端开发经历，熟悉 Java、Python 和 TypeScript，具备全栈独立开发能力。目前专注于 AI Agent，喜欢探索三维可视化，也热衷于把有趣的想法做成产品。
 
 ## 代表项目
 
@@ -43,7 +43,7 @@
 
 ## 常用工具
 
-**后端与 Agent**　`Go`　`Python`　`FastAPI`　`SQL`　`FAISS`<br>
+**后端与 Agent**　`Go`　`Java`　`Python`　`FastAPI`　`SQL`　`FAISS`<br>
 **界面与部署**　`TypeScript`　`React`　`Three.js`　`Docker`　`Cloudflare`
 
 ---
